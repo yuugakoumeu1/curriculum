@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>レトロブラザーズ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="hud" aria-label="ゲーム情報">
+      <div><span>SCORE</span><strong id="score">000000</strong></div>
+      <div><span>COINS</span><strong id="coins">00</strong></div>
+      <div><span>WORLD</span><strong>1-1</strong></div>
+      <div><span>TIME</span><strong id="time">300</strong></div>
+    </header>
+    <canvas id="game" width="960" height="540" aria-label="レトロな横スクロールアクションゲーム" role="img"></canvas>
+    <section class="help">
+      <h1>レトロブラザーズ</h1>
+      <p>PC: ← → / A Dで移動、Space / ↑ / Wでジャンプ。スマホ: 画面下のボタンで操作。コインを集め、敵を踏んで、旗まで進もう！</p>
+      <button id="restart" type="button">リスタート</button>
+    </section>
+    <nav class="touch-controls" aria-label="スマホ用操作ボタン">
+      <div class="move-buttons">
+        <button class="control-button" type="button" data-key="ArrowLeft" aria-label="左へ移動">←</button>
+        <button class="control-button" type="button" data-key="ArrowRight" aria-label="右へ移動">→</button>
+      </div>
+      <button class="control-button jump-button" type="button" data-key=" " aria-label="ジャンプ">JUMP</button>
+    </nav>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
